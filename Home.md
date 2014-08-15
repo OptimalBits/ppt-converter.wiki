@@ -10,4 +10,8 @@ Configure vrde:
 Run headless:
 ```VBoxHeadless -s "PPT Converter"```
 
+Check this for autostart, etc:
+
+http://askubuntu.com/questions/57220/start-vboxheadless-vm-at-startup
+
 
