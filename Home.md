@@ -24,6 +24,7 @@ VBoxManage internalcommands passwordhash "whatever"
 Password hash: 7b5f0d7a7720f1ea41d34358b6ecaa264c10b7948d721a5e64eb61079da13d28
 VBoxManage setextradata "PPT Converter" "VBoxAuthSimple/users/ppt" 7b5f0d7a7720f1ea41d34358b6ecaa264c10b7948d721a5e64eb61079da13d28
 
+
 ```
 
 ```
