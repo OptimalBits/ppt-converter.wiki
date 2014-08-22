@@ -17,6 +17,20 @@ VBoxManage modifyvm "PPT Converter" --natpf1 "pptconvert,tcp,,9123,,8080"
 Configure vrde:
 ```VBoxManage modifyvm "PPT Converter" --vrdeauthtype "external" --vrdeport 5123```
 
+Add a user and password
+```
+VBoxManage setproperty vrdeauthlibrary VBoxAuthSimple
+VBoxManage internalcommands passwordhash "whatever"
+Password hash: 7b5f0d7a7720f1ea41d34358b6ecaa264c10b7948d721a5e64eb61079da13d28
+VBoxManage setextradata "PPT Converter" "VBoxAuthSimple/users/ppt" 7b5f0d7a7720f1ea41d34358b6ecaa264c10b7948d721a5e64eb61079da13d28
+
+```
+
+```
+VBoxManage modifyvm "PPT Converter" --vrdeauthtype external
+```
+
+
 Run headless:
 ```VBoxHeadless -s "PPT Converter"```
 
