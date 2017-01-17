@@ -39,4 +39,24 @@ Check this for autostart, etc:
 
 http://askubuntu.com/questions/57220/start-vboxheadless-vm-at-startup
 
+Some other important stuff:
 
+Adding an extra HD
+```
+VBoxManage storageattach "PPT Converter" --storagectl "SATA" --device 0 --port 0 --type hdd --medium resized.vmdk
+```
+
+Registering a machine:
+```
+VBoxManage registervm /root/.config/VirtualBox/ppt-converter/PPT\ Converter.vbox
+```
+
+Remove audio adapter from .vbox file:
+```
+<AudioAdapter controller="HDA" driver="ALSA" enabled="true"/>
+```
+
+This was needed in ubuntu 16 for being able to access remotely:
+```
+VBoxManage setproperty vrdeextpack "Oracle VM VirtualBox Extension Pack"
+```
