@@ -16,6 +16,7 @@ VBoxManage modifyvm "PPT Converter" --natpf1 "pptconvert,tcp,,9123,,8080"
 
 Configure vrde:
 ```VBoxManage modifyvm "PPT Converter" --vrdeauthtype "external" --vrdeport 5123```
+```VBoxManage modifyvm "PPT Converter" --vrde on```
 
 Add a user and password
 ```
